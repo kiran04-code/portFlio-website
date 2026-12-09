@@ -302,10 +302,10 @@ const Hero = ({ loaderComplete }) => {
 
         {/* Visual Portrait + Typography + Orbiting Planes Stage */}
         <div className="relative flex-1 md:static flex items-end justify-center min-h-[54svh] md:min-h-0">
-          {/* Layer 1 (z-10): Oversized Editorial Typography behind the portrait */}
+          {/* Layer 1 (z-30 on mobile over chest fade, z-10 on desktop behind portrait) */}
           <div
             ref={textLayerRef}
-            className="absolute inset-x-0 bottom-[5%] sm:bottom-[7%] md:bottom-[12%] flex flex-col items-center justify-end text-center z-10 pointer-events-none leading-[0.82] px-1 md:px-2 will-change-transform"
+            className="absolute inset-x-0 bottom-[3.5%] sm:bottom-[5%] md:bottom-[12%] flex flex-col items-center justify-end text-center z-30 md:z-10 pointer-events-none leading-[0.82] px-1 md:px-2 will-change-transform"
             aria-hidden="true"
           >
             <div className="w-full flex justify-center py-0.5 overflow-hidden">
@@ -342,7 +342,7 @@ const Hero = ({ loaderComplete }) => {
           >
             <div
               ref={portraitWrapRef}
-              className="relative h-[60svh] sm:h-[68svh] md:h-[85svh] lg:h-[91svh] xl:h-[93svh] aspect-[3/4] max-w-[96vw] flex items-end justify-center will-change-transform"
+              className="relative h-[64svh] sm:h-[70svh] md:h-[85svh] lg:h-[91svh] xl:h-[93svh] aspect-[3/4] max-w-[96vw] flex items-end justify-center will-change-transform"
             >
               <img
                 src="/kiran_hero_cinematic.png?v=2"
@@ -361,8 +361,8 @@ const Hero = ({ loaderComplete }) => {
             className="absolute inset-0 z-30 pointer-events-none hero-plane-stage will-change-transform"
             aria-hidden="true"
           >
-            {/* Plane 1: Upper-left flank near portrait silhouette (Visible Mobile + Desktop) */}
-            <div className="hero-plane-item absolute left-[1%] sm:left-[6%] md:left-[16%] lg:left-[28%] xl:left-[27%] top-[24%] sm:top-[22%] lg:top-[20%] w-[114px] sm:w-[148px] lg:w-[180px] xl:w-[205px]">
+            {/* Plane 1: Upper-left flank clear of face/eyes (Visible Mobile + Desktop) */}
+            <div className="hero-plane-item absolute left-[0%] sm:left-[6%] md:left-[16%] lg:left-[28%] xl:left-[27%] top-[4%] sm:top-[8%] lg:top-[20%] w-[108px] sm:w-[144px] lg:w-[180px] xl:w-[205px]">
               <div className="hero-tech-plane hero-float-a rounded-[5px] p-2 lg:p-2.5 relative overflow-hidden">
                 <div className="absolute inset-0 hero-tech-plane-grid opacity-55" />
                 <div className="relative z-10 space-y-1 lg:space-y-1.5">
@@ -409,8 +409,8 @@ const Hero = ({ loaderComplete }) => {
               </div>
             </div>
 
-            {/* Plane 3: Upper-right flank off right ear/temple (Visible Mobile + Desktop) */}
-            <div className="hero-plane-item absolute right-[1%] sm:right-[6%] md:right-[12%] lg:right-[20%] xl:right-[23%] top-[20%] sm:top-[18%] lg:top-[16%] w-[118px] sm:w-[155px] lg:w-[205px] xl:w-[225px]">
+            {/* Plane 3: Upper-right flank clear of glasses/ear (Visible Mobile + Desktop) */}
+            <div className="hero-plane-item absolute right-[0%] sm:right-[6%] md:right-[12%] lg:right-[20%] xl:right-[23%] top-[7%] sm:top-[10%] lg:top-[16%] w-[110px] sm:w-[150px] lg:w-[205px] xl:w-[225px]">
               <div className="hero-tech-plane hero-float-b rounded-[5px] p-2 lg:p-3 relative overflow-hidden">
                 <div className="absolute inset-0 hero-tech-plane-grid opacity-50" />
                 <div className="relative z-10 space-y-1 lg:space-y-1.5">
