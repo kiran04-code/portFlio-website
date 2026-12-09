@@ -84,7 +84,7 @@
 .after-hero .work-count { vertical-align: top; display: inline-block; font: 12px 'JetBrains Mono', monospace; letter-spacing: -.5px; margin: 10px 0 0 14px; color: #a0a0a8; }
 .after-hero .work-intro-bottom { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 30px; color: #a0a0a8; font-size: 12px; }
 .after-hero .work-intro-bottom > span { display: flex; align-items: center; gap: 16px; font: 9px 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 1px; }
-.after-hero .project-stage { --project-accent: #d6efad; position: relative; display: flex; flex-direction: column; background: #000; padding-bottom: 32px; }
+.after-hero .project-stage { --project-accent: #ffffff; position: relative; display: flex; flex-direction: column; background: #000; padding-bottom: 32px; }
 .after-hero .project-stage.is-pinned { height: calc(100svh - 84px); min-height: 600px; display: grid; grid-template-rows: 62px minmax(0, 1fr) 88px 2px; padding-bottom: 16px; }
 .after-hero .project-stage-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 62px; border-top: 1px solid var(--motion-line); font: 11px 'JetBrains Mono', monospace; }
 .after-hero .project-total { color: #686871; }
@@ -96,7 +96,7 @@
 .after-hero .project-step-number { font-size: 8px; flex-shrink: 0; }
 .after-hero .project-step-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .after-hero .project-step-fill { position: absolute; bottom: 0; left: 0; right: 0; height: 2px; background: var(--project-accent); transform-origin: left; transform: scaleX(var(--step-progress, 0)); }
-.after-hero .project-step[aria-current] { color: #f2f2ee; border-color: var(--project-accent); background: #1d201a; }
+.after-hero .project-step[aria-current] { color: #ffffff; border-color: #ffffff; background: #1a1a1c; }
 .after-hero .project-step[aria-current] > img, .after-hero .project-step:hover > img { opacity: 1; }
 .after-hero .project-step:hover { background: #242426; color: #fff; border-color: #707076; }
 .after-hero .project-scroll-label { display: flex; align-items: center; gap: 12px; font-size: 8px; text-transform: uppercase; letter-spacing: 1px; color: #92929a; }
